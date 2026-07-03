@@ -39,5 +39,5 @@ Gulp · Vite · Git · Figma · json-server
 
 ### Contact
 
-[![Telegram]<img width="250" height="250" alt="Telegram_2019_Logo svg" src="https://github.com/user-attachments/assets/e20eeeb7-f5ef-4d45-8e59-ce93d3044308" />
+[<img width="250" height="250" alt="Telegram_2019_Logo svg" src="https://github.com/user-attachments/assets/e20eeeb7-f5ef-4d45-8e59-ce93d3044308" />
 ](https://t.me/d_bragina)
